@@ -1,0 +1,11 @@
+.env
+/venv
+
+.idea
+*.log
+media/*
+
+postgres_data
+
+__pycache__
+
